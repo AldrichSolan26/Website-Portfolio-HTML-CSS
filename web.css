@@ -4,10 +4,14 @@
   margin: 0;
   box-sizing: border-box;
 } */
+p{
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+               "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+}
 header {
 }
 .header_nav{
-    /* width: 100%; */
+    
     top:0;
     right:0;
     left:0;
@@ -19,6 +23,7 @@ header {
     background-color: #35d399f9;
     padding: 25px;
     z-index: 1000;
+    flex-wrap: wrap ;
 
 }
 
@@ -51,6 +56,7 @@ header {
 .header_Contact a{
   color: black;
   text-decoration: none;
+  border: 4px black solid;
 }
 
 .section_p{
@@ -115,7 +121,7 @@ header {
 .gif2{
   border: 5px solid whitesmoke;
 }
-.section_3{
+.section_3, .section_4{
   padding-top: 50px;
   display: flex;
   align-items: center;
@@ -124,25 +130,22 @@ header {
   gap: 40px;
 
 }
-.section_3p{
+.section_3p, .section_4p{
   font-size: 50px;
   font-family: "Philosopher";
   color:#111827;
 
 }
-.section_3a{
+.section_3a ,.section_4a{
   font-family: "Philosopher";
-  font-size: 40px;
+  font-size: 50px;
 }
-.border_3{
-  width: 100%;
+.border_3, .border_4{
+  width: 80%;
   height: 2px;
   background-color: #111827;
-  /* margin: 20px 0; */
 }
 .section_3ap{
-  /* margin-top: 20px; */
-  font-family: "Philosopher";
   font-size: 35px;
   gap: 40px;
   display: flex;
@@ -151,17 +154,6 @@ header {
   margin-top: 60px;
 }
 
-.image_3{
-  background-color: white;
-  color: black;
-  width: 350px;
-  border-radius: 12px;
-  overflow: hidden;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
-  display: flex;
-  justify-content: space-evenly;
-
-}
 .image3_container {
   display: flex;
   flex-direction: row; 
@@ -175,9 +167,8 @@ header {
   border-radius: 12px;
   object-fit: cover;
 }
-.section_3bp{
 
-  font-family: "Philosopher";
+.section_3bp{
   font-size: 35px;
   gap: 40px;
   display: flex;
@@ -188,31 +179,106 @@ header {
 
 }
 .image4_container{
-  display: flex;       
+    display: flex;       
     flex-direction: row; 
-    justify-content: space-evenly;  
-    align-items: center;     
+    align-items: center;    
+    gap:500px;
+    
 }
-.image4_container {
-  width: 1300px;           
-  overflow: hidden;
-
-}
-
-.slide-track {
-  display: flex;
-  gap: 500px;              
-  animation: scroll 10s linear infinite;
-}
-
-.slide-track img {
+.image4_container img{
   width: 300px;
-  height: auto;
+  height: 300px;
+}
+.section_3cp{
+  width:100%;
+  flex-wrap: wrap;
+}
+.section_3cp p{
+  font-family: Arial;
+  font-size: 30px;
+  display: block;
+  margin-left: 60px;
+}
+.image5_container {
+  display: flex;
+  flex-direction: column; 
+  flex-wrap: wrap; 
+}
+
+.image5_container img {
+  width: 800px;
+  height: 600px;
+  border-radius: 12px;
+  object-fit: cover;
+  margin-top:50px;
+}
+.image5_container p{
+  font-size: 60px;
+  text-align: center;
+}
+.border_5{
+  width: 100%;
+  height: 2px;
+  background-color: #111827;
+}
+.section_funfact,.section_skill {
+  background-color: #111827;
+  display: flex;
+
+  /* flex-wrap: wrap; */
+  align-items: center;
+  justify-content: space-evenly;
+}
+@media only screen and (max-width: 1200px) {
+  .section_funfact{
+  background-color: #111827;
+  display: flex;
+
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-evenly;
+  }
+}
+.section_funfact p, .section_skill p {
+  margin-left: 30px;
+  font-size: 30px;
+  color: #F9FAFB;
+  margin: 60px;
+}
+.section_funfact img{
+  width: 700px;
+  height: 600px;
+  margin-right: 30px;
+  border-radius: 5%;
+  border: 40px solid #10B981;
+}
+
+.skill_image_container{
+  border: solid black 5px;
+  border-radius: 5%;
+  display: flex;
+  flex-direction: column;
+  width: 400px;
+  align-items: center;
+}
+
+.skill_image_container img{
+  width: 180px;
+  height: 180px;
   object-fit: cover;
 }
 
-@keyframes scroll {
-  0% { transform: translateX(0); }
-  100% { transform: translateX(-700px); } /* tổng chiều rộng của 2 ảnh + gap */
+.skill_image_container p{
+  text-align: center;
+  font-size: 24px;
+  font-weight: 1000;
+
 }
+.image_skill{
+  display:flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap:500px;
+}
+
 
